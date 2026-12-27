@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-035955-0AF3-SilvaHingeTrapezoidLocalization",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "4f8f12e43246fba360d0d1a986467ae351b7dee02694e5b3fbb5492d37276372",
+      "source": {
+        "revision": "c8dd8f1aaa4fbbf8deb522be86245205db1f88bf",
+        "path": "README.md",
+        "sha256": "2090330a704ea6610ba1394bd0a00a7648a40d3af947b6b06cf2e2a75f2056c2",
+        "authors": [
+          "A. M. Silva"
+        ],
+        "locator": "Appendix A, p. 10, Lemma 1 proof, deterministic hinge localization",
+        "prior_credit": "A. M. Silva gives the deterministic hinge estimate within the proof of Lemma 1."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let \\(b,u\\in\\mathbb R\\), \\(\\delta>0\\), and \\(h_b(x)=(x-b)_+\\). For the signed trapezoid error equal to the endpoint average of \\(h_b\\) over \\([u-\\delta,u+\\delta]\\) minus its integral average, its absolute value is at most \\(2\\delta\\) and it vanishes whenever \\(|u-b|>\\delta\\).",
+          "title": "Localization of the trapezoid error for a hinge",
+          "value": "The bound and exact vanishing away from the hinge are the deterministic input controlling the exceptional summands in the Stein estimate."
+        },
+        "zh": {
+          "statement": "设 \\(b,u\\in\\mathbb R\\)、\\(\\delta>0\\)，令 \\(h_b(x)=(x-b)_+\\)。在 \\([u-\\delta,u+\\delta]\\) 上，以 \\(h_b\\) 的端点平均减积分平均定义有符号梯形误差。其绝对值至多为 \\(2\\delta\\)，且当 \\(|u-b|>\\delta\\) 时为零。",
+          "title": "正部函数梯形误差的局部化",
+          "value": "该界和远离折点时误差恰为零，是控制 Stein 估计中例外项的确定性依据。"
+        }
+      }
+    }
+  }
 }
