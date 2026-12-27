@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At unit radius with the threshold at the center the exact error is one quarter.",
+      "clause": "bound",
+      "conclusion": "The absolute error is at most twice the radius, preserving the source's weaker uniform bound.",
+      "definitions": "The error is the arithmetic average of the two endpoint values less the interval integral divided by its length.",
+      "dependencies": "Integrate either the zero function, an affine branch or a triangular positive part according to the threshold location.",
+      "hypotheses": "The positive radius makes this normalization nonzero, and the hinge is integrable on the compact interval.",
+      "nonvacuity": "If the threshold is well outside the interval the function is affine and the error is zero.",
+      "quantifiers": "Every real center and threshold and every positive real interval radius are quantified.",
+      "scope_and_credit": "This is the deterministic crossing estimate stated in the Appendix A trapezoid argument.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If the threshold equals an interval endpoint the integral is still affine or zero and the error vanishes.",
+      "clause": "localization",
+      "conclusion": "The error is exactly zero when the hinge threshold does not lie in the interval.",
+      "definitions": "The distance is the absolute difference between center and threshold.",
+      "dependencies": "The integral average of an affine function on a symmetric interval equals its endpoint average.",
+      "hypotheses": "The strict inequality puts the hinge threshold outside the closed integration interval.",
+      "nonvacuity": "An interior threshold can have positive error, for example the central unit-radius case.",
+      "quantifiers": "The implication tests every threshold whose distance from the center exceeds the positive radius.",
+      "scope_and_credit": "The source says the error vanishes unless the threshold falls inside the observation interval.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "54d69b7558de85a2024dc83d4e1e7730693e36f07ad29dc01f00c5c608f1724e",
+  "repository": "lean4human/L4H-20261227-035955-0AF3-SilvaHingeTrapezoidLocalization",
+  "reviewer_operation": "site-review-zhulx6V1g5iqz2toryV9JIJhGKbnw46LfGS36yGO_Rg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source and both translations state the normalized integral-average error, including exact zero outside the crossing range. Subtract the threshold and center the interval. When the kink is interior its positive-part integral is a triangle with area equal to half the square of the positive side length. The exact error then has maximum one quarter of the interval radius, in agreement with the weaker source bound. The source algebra and boundary cases have been checked in Lean. A full integral import was unavailable locally. The assigned source and target digests match.",
+  "source_digest": "2090330a704ea6610ba1394bd0a00a7648a40d3af947b6b06cf2e2a75f2056c2",
+  "target_id": "proposition"
+}
