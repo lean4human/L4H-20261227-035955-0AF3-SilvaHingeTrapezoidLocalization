@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "4f8f12e43246fba360d0d1a986467ae351b7dee02694e5b3fbb5492d37276372",
-      "source": {
-        "revision": "c8dd8f1aaa4fbbf8deb522be86245205db1f88bf",
-        "path": "README.md",
-        "sha256": "2090330a704ea6610ba1394bd0a00a7648a40d3af947b6b06cf2e2a75f2056c2",
-        "authors": [
-          "A. M. Silva"
-        ],
-        "locator": "Appendix A, p. 10, Lemma 1 proof, deterministic hinge localization",
-        "prior_credit": "A. M. Silva gives the deterministic hinge estimate within the proof of Lemma 1."
-      },
       "reading": {
         "en": {
           "statement": "Let \\(b,u\\in\\mathbb R\\), \\(\\delta>0\\), and \\(h_b(x)=(x-b)_+\\). For the signed trapezoid error equal to the endpoint average of \\(h_b\\) over \\([u-\\delta,u+\\delta]\\) minus its integral average, its absolute value is at most \\(2\\delta\\) and it vanishes whenever \\(|u-b|>\\delta\\).",
@@ -35,7 +23,43 @@
           "title": "正部函数梯形误差的局部化",
           "value": "该界和远离折点时误差恰为零，是控制 Stein 估计中例外项的确定性依据。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The fold may coincide with either endpoint. The absolute bound applies there. The vanishing implication states the strict exterior condition from the source.",
+        "correspondence": {
+          "conclusion": "The bound and exact vanishing away from the hinge are the deterministic input controlling the exceptional summands in the Stein estimate.",
+          "correspondence": "Every displayed conclusion is a separate conjunct. The clause map identifies each binding and mathematical conclusion.",
+          "definitions": "The named Lean definitions give the mathematical functions in the bilingual statement.",
+          "hypotheses": "The target uses the domains and hypotheses of the cited paragraph.",
+          "reviewer": "site-review-zhulx6V1g5iqz2toryV9JIJhGKbnw46LfGS36yGO_Rg",
+          "scope": "The interval is centered at a real point with strictly positive half-width. The hinge threshold is real.",
+          "source_statement": "The interval is centered at a real point with strictly positive half-width. The hinge threshold is real."
+        },
+        "dependencies": "Lean and Mathlib provide the real order, finite sums, integral or finite envelope definitions. No private proof is needed to understand the target.",
+        "domains": "The interval is centered at a real point with strictly positive half-width. The hinge threshold is real.",
+        "evidence": {
+          "audit_sha256": "2613e4c7ee72daa24e90d1ad66623be455c971bff682e7be7f5814a2f03830b3",
+          "owner_pull_request": 1,
+          "proposal_sha256": "54d69b7558de85a2024dc83d4e1e7730693e36f07ad29dc01f00c5c608f1724e"
+        },
+        "nonvacuity": "Center zero, threshold zero and half-width one give an interior hinge, with endpoint average one half and integral average one quarter.",
+        "preparer": "site-publication-c8dd8f1aaa4fbbf8deb522be86245205db1f88bf",
+        "reviewer": "site-review-zhulx6V1g5iqz2toryV9JIJhGKbnw46LfGS36yGO_Rg",
+        "source_sha256": "2090330a704ea6610ba1394bd0a00a7648a40d3af947b6b06cf2e2a75f2056c2",
+        "target_digest": "4f8f12e43246fba360d0d1a986467ae351b7dee02694e5b3fbb5492d37276372"
+      },
+      "source": {
+        "authors": [
+          "A. M. Silva"
+        ],
+        "locator": "Appendix A, p. 10, Lemma 1 proof, deterministic hinge localization",
+        "path": "README.md",
+        "prior_credit": "A. M. Silva gives the deterministic hinge estimate within the proof of Lemma 1.",
+        "revision": "c8dd8f1aaa4fbbf8deb522be86245205db1f88bf",
+        "sha256": "2090330a704ea6610ba1394bd0a00a7648a40d3af947b6b06cf2e2a75f2056c2"
+      },
+      "state": "ready",
+      "target_digest": "4f8f12e43246fba360d0d1a986467ae351b7dee02694e5b3fbb5492d37276372"
     }
   }
 }
